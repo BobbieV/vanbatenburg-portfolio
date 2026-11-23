@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Lacquer&family=Montserrat:wght@400;600&display=swap');
+/***************************
+Bootstrap Variables Override
+***************************/
+:root {
+    /* Replace the primary color from UI kit */
+    --bs-primary: #a0c426;
+
+    /* Replace the secondary color from UI kit */
+    --bs-secondary: #c96cef;
+
+    /* Replace the dark color from UI kit */
+    --bs-dark: #001021;
+
+    /* Replace the light color from UI kit */
+    --bs-light: #faf9dc;
+}
+/******************************
+Global Styles and UI Components
+*******************************/
+
+/* define primary background color and main typeface */
+body {
+    background-color: var(--bs-dark);
+    font-family: "Montserrat", sans-serif;
+}
+
+/* define button specifications */
+.btn-primary {
+    /* change button color*/
+    background-color : var(--bs-primary);
+    color: var(--bs-light);
+    border: none;
+}
+
+.btn-secondary {
+    /* change button color*/
+    background-color : var(--bs-secondary);
+    color: var(--bs-dark);
+    border: none;
+}
+
+.btn-primary:hover {
+    /* change button hover color*/
+    background-color : var(--bs-secondary);
+    color: var(--bs-dark);
+    border: none;
+}
+
+.btn-secondary:hover {
+    /* change button hover color*/
+    background-color : var(--bs-dark);
+    color: var(--bs-secondary);
+    border: none;
+}
+
+/* define nav colors */
+.nav-link {
+    color: var(--bs-primary);
+}
+
+.nav-link:hover {
+    color: var(--bs-secondary);
+}
+.header {
+    color: var(--bs-primary);
+
+}
+
+header {
+    stroke: 3px;
+}
+
+.navbar-brand {
+    color:var(--bs-primary);
+}
+
+.navbar-toggler {
+    color: var(--bs-primary);
+}
+.navbar-toggler-icon {
+    color: var(--bs-primary);
+}
+
+.hero {
+    color: var(--bs-primary);
+}
+
+/***************
+Typography
+***************/
+
+h2 {
+    color:var(--bs-primary);
+    font-size: 1.25rem;
+    font-family: "Montserrat";
+    font-weight: 600;
+}
+
+h3 {
+    color: var(--bs-primary);
+    font-size: 1rem;
+    font-family: "Montserrat";
+    font-weight: 400;
+}
+
+/* define size of rules header text */
+.rh1, .rh2 {
+    font-family: "Lacquer", system-ui;
+    font-size: 8dvh;
+}
+
+/* define size of rules body text */
+.rules-text {
+    font-size: 1rem;
+}
+
+/* define WORK section title text */
+.WORK-title {
+    color: var(--bs-light);
+    opacity: .14;
+    font-family: "Montserrat";
+    font-weight: 900;
+}
+
+/* define WORK section label text */
+.work-section-label {
+    font-family: "Lacquer", system-ui;
+    font-size: 6dvh;
+    text-align: left;
+    color: var(--bs-dark);
+}
+
+.work-card-title {
+    font-family: "Lacquer", system-ui;
+    font-size: 3dvh;
+    color: var(--bs-dark);
+}
+/*******************
+Page-Specific Styles
+*******************/
+
+/* "Hi I'm Bobbie" intro text */
+#intro {
+    font-family: "Lacquer", system-ui;
+    font-size: 6rem;
+}
+
+/* Define card body color */
+.card-body {
+    background-color: #faf9dc;
+}
+
+.card-title {
+    color: var(--bs-dark);
+    background-color: var(--bs-primary);
+    font-family: "Lacquer", system-ui;
+    font-size: 1rem;
+    text-align: left;
+    margin: -1rem;
+
+
+
+}
+
+.work {
+    background-color: var(--bs-secondary);
+    border:var(--bs-primary);
+    border-style: solid;
+    border-radius: 10px;
+}
+/*
+.about {
+    margin: 0px 40px 0px;
+}
+*/
+#sl-about {
+    color: var(--bs-primary);
+    margin: 16px -20px 0px;
+}
+
+.rh2 {
+    color: var(--bs-secondary);
+}
+
+.rules {
+    color: var(--bs-primary);
+    padding: 0px 32px, 0px;
+}
+
+.rules-images {
+    padding: 32px;
+}
+
+.rules-text {
+    color: var(--bs-primary);
+    width: 33vw;
+}
+
+.connect {
+    background-color: var(--bs-primary);
+    color: var(--bs-dark);
+    padding-top: 16px;
+}
+
+.collab-lead-in {
+    color: var(--bs-dark);
+}
+
+.connect-content {
+    margin: 0px 40px 0px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.Motion {
+    background-color: var(--bs-primary);
+}
+
+.Interactive {
+    background-color: var(--bs-secondary);
+}
+
+.Static {
+    background-color: var(--bs-primary);
+}

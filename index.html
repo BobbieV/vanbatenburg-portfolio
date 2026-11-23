@@ -11,19 +11,19 @@
     <!-- REQUIRED: Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
-    <!-- REQUIRED: Your Custom CSS-->
-    <link rel="stylesheet" href="css/style.css">
-
     <!-- REQUIRED: Google Font API -->
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap" rel="stylesheet">
-</head>
-
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Lacquer&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- REQUIRED: Your Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
 <body>
     <!-- Content will go here -->
     <!-- Start of Header Section -->
-    <header class="py-3">
+    <header class=" header py-3">
         <img src="images/logo icon left corner.png" alt="Bobbie VanBatenburg profile image">
-        <nav class="navbar" navbar-expand-lg>
+        <nav class="navbar navbar-expand-lg">
             <a class="navbar-brand" href="#">BOBBIE VANBATENBURG</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
             data-bs-target="#navbarNav"
@@ -32,9 +32,9 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">WORK</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/work.html">WORK</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/index.html#About">ABOUT</a></li>
                     <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
                 </ul>
             </div>
@@ -42,83 +42,122 @@
     </header>
     <!-- End of Header Section -->
     <!-- Start of Hero Section -->
-    <section class="hero">
-        <h1>Hi, I'm Bobbie!</h1>
-        <img src="images/ridiculousProfileImage.png" alt="Bobbie VanBatenburg profile image">
-        <h2>Motion graphics and interactive media for people with something to say.</h2>
-        <h3>I make the serious stuff wonderfully weird, so your audience listens, laughs, and remembers.</h3>
-        <button>SEE MY WORK</button>
+    <section class="hero m-2">
+        <div class="headline-text-image">
+            <h1 id="intro">Hi, I'm Bobbie!</h1>
+            <img src="images/ridiculousProfileImage.png" alt="Bobbie VanBatenburg profile image">
+        </div>
+            <h2 class="my-2">Motion graphics and interactive media for people with something to say.</h2>
+            <h3 class="my-2">I make the serious stuff wonderfully weird, so your audience listens, laughs, and remembers.</h3>
+            <a class="btn btn-primary my-2" href="/work.html" role="button">SEE MY WORK</a>
     </section>
     <!-- End of Hero Section -->
     <!-- Start of WORK Section -->
     <section class="work">
-        WORK
-        <div class="about-cards">
-            <div class="card" class="card1">
-                <img src="images/motion icon w bg.png">
-                    <div class="card-text">
-                        <h4>MOTION</h4>
-                        <p>Hold on to your eyeballs.</p>
-                        <button>WATCH NOW</button>
+        <div class="container my-2">
+            <p class="section-label">WORK</p>
+            <div class="row" id="work-cards">
+                <!-- Start of MOTION card -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card ">
+                        <img src="images/motion icon w bg.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                          <h4 class="card-title p-3">MOTION</h4>
+                          <p class="card-text py-3">Hold on to your eyeballs.</p>
+                          <a href="/work.html#Motion" class="btn btn-primary">WATCH NOW</a>
+                        </div>
+                      </div>
+                </div>
+                <!-- End of MOTION card -->
+                <!-- Start of INTERACTIVE card -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/interactive icon w bg.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h4 class="card-title p-3">INTERACTIVE</h4>
+                            <p class="card-text py-3">Tap around and find out.</p>
+                            <a href="/work.html#Interactive" class="btn btn-primary">CLICK NOW</a>
+                        </div>
                     </div>
-            </div>
-            <div class="card" class="card2">
-                <img src="images/interactive icon w bg.png">
-                <div class="card-text">
-                    <h4>INTERACTIVE</h4>
-                    <p>Tap around and find out.</p>
-                    <button>CLICK NOW</button>
                 </div>
-            </div>
-            <div class="card" class="card3">
-                <img src="images/static icon w bg.png">
-                <div class="card-text">
-                    <h4>STATIC</h4>
-                    <p>Zero moving parts. <br> Maximum personality.</p>
-                    <button>LOOK NOW</button>
+                <!-- End of INTERACTIVE card -->
+                <!-- Start of STATIC card -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card">
+                        <img src="images/static icon w bg.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h4 class="card-title p-3">STATIC</h4>
+                            <p class="card-text py-3">Zero moving parts.<br>Maximum personality.</p>
+                            <a href="/work.html#Static" class="btn btn-primary">LOOK NOW</a>
+                        </div>
+                    </div>
                 </div>
+                <!-- End of STATIC card -->
             </div>
         </div>
     </section>
     <!-- End of WORK Section -->
     <!-- Start of ABOUT Section -->
-    <section class="about">
-        ABOUT
-        <H2>RULE #1: WE ALWAYS HAVE FUN</H2>
-        <div class="rules" class="rule1">
-            <p>The fastest way to your audience's heart is through their stomach.
-                <br>The second fastest way is through their sense of humor.
-                <br>BAD NEWS: I can't cook.
-                <br>GOOD NEWS: I am a one woman circus.</p>
-            <img src="images/Green alien head.svg">
-        </div>
-        <H2>RULE #2: THERE ARE NO RULES</H2>
-        <div class="rules" class="rule2">
-            <img src="images/fist.png">
-            <p>Creativity shouldn't have limits.
-                <br>As long as RULE #1 is being met, everything else follows.
-                <br>What's not fun? Missing deadlines, treating people poorly, and being unsafe.
-                <br>As long as we're having fun (and meeting our responsibilities IS fun) there's nothing we can't do.
-            </p>
+    <section class="about" id="About">
+        <div class="container m-2">
+            <p class="section-label m-2" id="sl-about">ABOUT</p>
+            <div class="row">
+                <div class="col">
+                    <div class="row">
+                        <div class="col m-2" id="rule-headers">
+                            <H2 class="rh1">RULE #1: </H2>
+                            <H2 class="rh2">WE ALWAYS HAVE FUN</H2>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 m-2" id="rule1">
+                            <p class="rules-text m-2">The fastest way to your audience's heart is through their stomach.
+                            <br>The second fastest way is through their sense of humor.
+                            <br>BAD NEWS: I can't cook.
+                            <br>GOOD NEWS: I am a one woman circus.</p>
+                            <img src="images/Green alien head.svg" class="rules-images">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col m-2" id="rule-headers">
+                    <H2 class="rh1">RULE #2:</H2>
+                    <H2 class="rh2">THERE ARE NO RULES</H2>
+                </div>
+                <div class="col-12 m-2" id="rule2">
+                    <img src="images/fist.png" class="rules-images">
+                    <p class="rules-text">Creativity shouldn't have limits.
+                        <br>As long as RULE #1 is being met, everything else follows.
+                        <br>What's not fun? Missing deadlines, treating people poorly, and being unsafe.
+                        <br>As long as we're having fun (and meeting our responsibilities IS fun) there's nothing we can't do.
+                    </p>
+                </div>
+            </div>
         </div>
     </section>
     <!-- End of ABOUT Section -->
     <!-- Start of CONNECT Section -->
     <section class="connect">
-        CONNECT
-        <div class="connect-text">
-            <h2>Collaboration is one of my super powers and I can't wait to hear your ideas.</h2>
-            <p>Send me a quick email with who you are, what you're working on and how I can help.
-                <br>I love learning about new projects so I will get back to you within a couple of days, or faster if possible. 
-            </p>
-            <button>CONNECT NOW</button>
+        <div class="container m-2">
+            <p class="section-label m-2">CONNECT</p>
+            <div class ="row m-2" id="connect-content">
+                <div class="col my-2" id="connect-text">
+                    <h2 class="collab-lead-in">Collaboration is one of my super powers and I can't wait to hear your ideas.</h2>
+                    <p>Send me a quick email with who you are, what you're working on and how I can help.
+                    <br>I love learning about new projects so I will get back to you within a couple of days, or faster if possible.
+                    </p>
+                    <a class="btn btn-secondary my-2" href="#" role="button">CONNECT NOW</a>
+                </div>
+                <div class="col">
+                    <img src="images/interstellar blue ufo.svg" alt="spray painted rendering of a ufo">
+                </div>
+            </div>
         </div>
-        <img src="images/interstellar blue ufo.svg" alt="spray painted rendering of a ufo">
-
     </section>
     <!-- End of CONNECT Section -->
     <!-- Start of FOOTER Section -->
-    <footer class="footer">
+    <footer class="footer m-2">
         FOOTER
     </footer>
     <!-- End of FOOTER Section -->
