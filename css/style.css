@@ -131,11 +131,6 @@ h3 {
     color: var(--bs-dark);
 }
 
-.work-card-title {
-    font-family: "Lacquer", system-ui;
-    font-size: 3dvh;
-    color: var(--bs-dark);
-}
 /*******************
 Page-Specific Styles
 *******************/
@@ -194,7 +189,6 @@ Page-Specific Styles
 
 .rules-text {
     color: var(--bs-primary);
-    width: 33vw;
 }
 
 .connect {
@@ -213,6 +207,13 @@ Page-Specific Styles
 img {
     max-width: 100%;
     height: auto;
+}
+.work-card-title {
+    font-family: "Lacquer", system-ui;
+    color: var(--bs-dark);
+    font-size: 2rem;
+    text-align: left;
+    margin: -1rem;
 }
 
 .Motion {
