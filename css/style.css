@@ -226,3 +226,23 @@ img {
 .Static {
     background-color: var(--bs-primary);
 }
+
+.project-details {
+    background-color: var(--bs-primary);
+}
+.pd-card-title {
+    color: var(--bs-dark);
+    background-color: var(--bs-primary);
+    font-family: "Lacquer", system-ui;
+    font-size: 2rem;
+    text-align: left;
+    margin: -1rem;
+}
+
+.go-back {
+    color: var(--bs-secondary);
+}
+
+.go-back:hover {
+    color: var(--bs-primary);
+}
