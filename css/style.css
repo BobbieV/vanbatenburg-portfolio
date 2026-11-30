@@ -183,9 +183,9 @@ Page-Specific Styles
     padding: 0px 32px, 0px;
 }
 
-.rules-images {
+/*.rules-images {
     padding: 32px;
-}
+}*/
 
 .rules-text {
     color: var(--bs-primary);
