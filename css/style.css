@@ -429,6 +429,13 @@ img {
     background-color: var(--bs-test2);
 }
 
+.section-title {
+    display: flex;
+    align-content: center;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
 
 /* Project Details page */
 
