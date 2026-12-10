@@ -437,6 +437,13 @@ img {
     align-items: center;
 }
 
+.card-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
 /* Project Details page */
 
 .project-details {
