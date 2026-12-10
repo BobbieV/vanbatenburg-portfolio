@@ -14,6 +14,20 @@ Bootstrap Variables Override
 
     /* Replace the light color from UI kit */
     --bs-light: #faf9dc;
+
+    /* TEST */
+    --bs-test1: #080d24;
+    --bs-test2: #4a1d6e;
+    --bs-test3: #0d1229;
+    --bs-test4: #081b24;
+    --bs-test5: #111530;
+    --bs-test6: #8d52a3;
+    --bs-test7: #885496;
+    --bs-test8: #738938;
+    --bs-test9: #6e8740;
+    --bs-test10: #5c762b;
+    --bs-test11: #6d8432;
+
 }
 /******************************
 Global Styles and UI Components
@@ -21,28 +35,63 @@ Global Styles and UI Components
 
 /* define primary background color and main typeface */
 body {
-    background-color: var(--bs-dark);
+    background-color: var(--bs-test1);
     font-family: "Montserrat", sans-serif;
 }
 
-/* define button specifications */
-.btn-primary {
+/* HOME page buttons */
+.btn-HOMEhero {
     /* change button color*/
-    background-color : var(--bs-primary);
+    background-color : var(--bs-test11);
     color: var(--bs-light);
     border: none;
+    transition: box-shadow 10s ease-out, color 3s ease-out, background-color 3s ease;
 }
 
-.btn-secondary {
+.btn-HOMEhero:hover {
+    /* change button hover color*/
+    background-color : var(--bs-light);
+    color: var(--bs-test11);
+    border: .5px solid var(--bs-primary);
+    box-shadow: 0 0 20px var(--bs-primary);
+    box-shadow: 0 0 10px var(--bs-light);
+}
+
+.btn-HOMEwork {
     /* change button color*/
-    background-color : var(--bs-secondary);
+    background-color : var(--bs-test11);
     color: var(--bs-dark);
     border: none;
 }
 
-.btn-primary:hover {
+.btn-HOMEwork:hover {
     /* change button hover color*/
-    background-color : var(--bs-secondary);
+    background-color : var(--bs-primary);
+    color: var(--bs-light);
+    border: .5px solid var(--bs-primary);
+    box-shadow: 0 0 15px var(--bs-primary);
+}
+
+.btn-HOMEconnect {
+    /* change button color*/
+    background-color : var(--bs-primary);
+    color: var(--bs-dark);
+    border: none;
+    transition: box-shadow 10s ease-out, color 3s ease-out, background-color 3s ease;
+}
+
+.btn-HOMEconnect:hover {
+    /* change button hover color*/
+    background-color : var(--bs-light);
+    color: var(--bs-primary);
+    border: .75px solid var(--bs-primary);
+    box-shadow: 0 0 20px var(--bs-primary);
+    box-shadow: 0 0 10px var(--bs-light);
+}
+
+.btn-secondary {
+    /* change button color*/
+    background-color : var(--bs-primary);
     color: var(--bs-dark);
     border: none;
 }
@@ -52,18 +101,82 @@ body {
     background-color : var(--bs-dark);
     color: var(--bs-secondary);
     border: none;
+    box-shadow: 0 0 25px var(--bs-primary);
 }
 
-/* define nav colors */
-.nav-link {
+/* WORK page buttons */
+
+.btn-WORKmotion {
+    /* change button hover color*/
+    background-color : var(--bs-test7);
+    color: var(--bs-dark);
+    border: none;
+}
+
+.btn-WORKmotion:hover {
+    /* change button hover color*/
+    background-color : var(--bs-dark);
+    color: var(--bs-secondary);
+    border: none;
+    box-shadow: 0 0 15px var(--bs-secondary);
+}
+
+.btn-WORKinteractive {
+    /* change button hover color*/
+    background-color : var(--bs-test10);
+    color: var(--bs-dark);
+    border: none;
+}
+
+.btn-WORKinteractive:hover {
+    /* change button hover color*/
+    background-color : var(--bs-dark);
     color: var(--bs-primary);
+    border: none;
+    box-shadow: 0 0 15px var(--bs-primary);
+}
+
+.btn-WORKstatic {
+    /* change button hover color*/
+    background-color : var(--bs-test7);
+    color: var(--bs-dark);
+    border: none;
+}
+
+.btn-WORKstatic:hover {
+    /* change button hover color*/
+    background-color : var(--bs-dark);
+    color: var(--bs-secondary);
+    border: none;
+    box-shadow: 0 0 15px var(--bs-secondary);
+}
+
+/* Navigation */
+
+#navbar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+.nav-link {
+    color: var(--bs-test8);
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .nav-link:hover {
-    color: var(--bs-secondary);
+    color:var(--bs-light);
+    text-shadow: 0 0 20px var(--bs-primary);
 }
 .header {
-    color: var(--bs-primary);
+    color: var(--bs-test6);
 
 }
 
@@ -72,14 +185,33 @@ header {
 }
 
 .navbar-brand {
-    color:var(--bs-primary);
+    color:var(--bs-test11);
+    font-family: "Montserrat";
+    font-weight: 100;
+    font-size: 2dvh;
+}
+
+.navbar-brand:hover {
+    color:var(--bs-light);
+    text-shadow: 0 0 20px var(--bs-primary);
 }
 
 .navbar-toggler {
     color: var(--bs-primary);
+
 }
 .navbar-toggler-icon {
-    color: var(--bs-primary);
+    filter: invert(85%) sepia(90%) saturate(365%) hue-rotate(36deg) brightness(46%) contrast(71%);
+}
+
+.navbar-toggler:hover .navbar-toggler-icon {
+
+    filter: invert(96%) sepia(14%) saturate(468%) hue-rotate(15deg) brightness(106%) contrast(96%) drop-shadow(0 0 8px var(--bs-primary));
+
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
 }
 
 .hero {
@@ -91,14 +223,14 @@ Typography
 ***************/
 
 h2 {
-    color:var(--bs-primary);
+    color:var(--bs-test11);
     font-size: 1.25rem;
     font-family: "Montserrat";
     font-weight: 600;
 }
 
 h3 {
-    color: var(--bs-primary);
+    color: var(--bs-test8);
     font-size: 1rem;
     font-family: "Montserrat";
     font-weight: 400;
@@ -115,20 +247,51 @@ h3 {
     font-size: 1rem;
 }
 
+/*  WORK page */
+
 /* define WORK section title text */
 .WORK-title {
-    color: var(--bs-light);
-    opacity: .14;
+    color: var(--bs-dark);
+    font-size: 10dvh;
     font-family: "Montserrat";
     font-weight: 900;
+    text-shadow: 0 0 25px var(--bs-primary);
 }
 
 /* define WORK section label text */
-.work-section-label {
-    font-family: "Lacquer", system-ui;
-    font-size: 6dvh;
+.work-section-label-motion {
+    font-family: "Montserrat", system-ui;
+    font-weight: 100;
+    font-size: 7dvh;
     text-align: left;
-    color: var(--bs-dark);
+    color: var(--bs-secondary);
+    /*-webkit-text-stroke: .25px var(--bs-light);*/
+    /*text-shadow: 0 0 25px var(--bs-light);*/
+}
+
+.work-section-label-interactive {
+    font-family: "Montserrat", system-ui;
+    font-weight: 100;
+    font-size: 7dvh;
+    text-align: left;
+    color: var(--bs-primary);
+    /*-webkit-text-stroke: .25px var(--bs-test3); */
+    /*text-shadow: 0 0 25px var(--bs-light);*/
+}
+
+.work-section-label-static {
+    font-family: "Montserrat", system-ui;
+    font-weight: 100;
+    font-size: 7dvh;
+    text-align: left;
+    color: var(--bs-secondary);
+    /*-webkit-text-stroke: .25px var(--bs-light);*/
+    /*text-shadow: 0 0 25px var(--bs-light);*/
+}
+
+.card-img-top {
+    display: flex;
+    justify-self: right;
 }
 
 /*******************
@@ -139,16 +302,32 @@ Page-Specific Styles
 #intro {
     font-family: "Lacquer", system-ui;
     font-size: 6rem;
+    display: flex;
+    justify-content: center;
 }
 
-/* Define card body color */
+/* HOMEpage WORK section */
+
+#HOME-WORK-section-label {
+    color:#738938
+}
 .card-body {
-    background-color: #faf9dc;
+    background-color: var(--bs-light);
+}
+.card {
+    display: flex;
+    height: auto;
+    margin: 20px 5px;
+
+}
+
+.card-text {
+    height: 20dvh
 }
 
 .card-title {
     color: var(--bs-dark);
-    background-color: var(--bs-primary);
+    background-color: var(--bs-test11);
     font-family: "Lacquer", system-ui;
     font-size: 1rem;
     text-align: left;
@@ -159,50 +338,69 @@ Page-Specific Styles
 }
 
 .work {
-    background-color: var(--bs-secondary);
-    border:var(--bs-primary);
+    background-color: var(--bs-test3);
+    border:var(--bs-test2);
     border-style: solid;
     border-radius: 10px;
+    box-shadow: 0 0 15px var(--bs-test6);
 }
-/*
-.about {
-    margin: 0px 40px 0px;
-}
-*/
+/* HOMEpage ABOUT section */
 #sl-about {
-    color: var(--bs-primary);
+    color: var(--bs-test8);
     margin: 16px -20px 0px;
 }
 
 .rh2 {
-    color: var(--bs-secondary);
+    color: var(--bs-test6);
+}
+
+#RH1-1, #RH1-2, #RH2-1, #RH2-2 {
+    transition: text-shadow 1s ease-out, color 1s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-color 1s ease;
+}
+#RH1-1:hover, #RH1-2:hover, #RH2-1:hover, #RH2-2:hover {
+    color: var(--bs-light);
+    text-shadow: 0 0 25px var(--bs-light);
 }
 
 .rules {
-    color: var(--bs-primary);
+    color: var(--bs-test6);
     padding: 0px 32px, 0px;
 }
 
-/*.rules-images {
-    padding: 32px;
-}*/
-
 .rules-text {
-    color: var(--bs-primary);
+    color: var(--bs-test11);
 }
 
+/* HOMEpage CONNECT section */
 .connect {
-    background-color: var(--bs-primary);
+    background-color: var(--bs-test10);
     color: var(--bs-dark);
     padding-top: 16px;
+    box-shadow: 0 0 15px var(--bs-secondary)
 }
 
 .collab-lead-in {
-    color: var(--bs-dark);
+    color: var(--bs-test1);
+    transition: text-shadow 10s ease-out, color 3s ease-out, background-color 10s ease;
 }
 
+.collab-lead-in:hover {
+    color: var(--bs-light);
+    text-shadow: 0 0 20px var(--bs-primary);
+    -webkit-text-stroke-width: .125px;
+    -webkit-text-stroke-color: var(--bs-primary);
+}
 .connect-content {
     margin: 0px 40px 0px;
+}
+
+#connect-text {
+    color:#080d24;
+    transition: text-shadow 10s ease-out, color 3s ease-out, background-color 10s ease;
+}
+#connect-text:hover {
+    color: var(--bs-light);
+    text-shadow: 0 0 20px var(--bs-primary);
 }
 img {
     max-width: 100%;
@@ -216,21 +414,36 @@ img {
     margin: -1rem;
 }
 
+
+/* WORK page*/
+
 .Motion {
-    background-color: var(--bs-primary);
+    background-color: var(--bs-test2);
 }
 
 .Interactive {
-    background-color: var(--bs-secondary);
+    background-color: var(--bs-test9);
 }
 
 .Static {
-    background-color: var(--bs-primary);
+    background-color: var(--bs-test2);
 }
+
+
+/* Project Details page */
 
 .project-details {
     background-color: var(--bs-primary);
 }
+
+.PD-title {
+    color: var(--bs-dark);
+    font-family: "Montserrat";
+    font-weight: 900;
+    text-shadow: 0 0 25px var(--bs-primary);
+    font-size: 8dvh;
+}
+
 .pd-card-title {
     color: var(--bs-dark);
     background-color: var(--bs-primary);
@@ -241,9 +454,66 @@ img {
 }
 
 .go-back {
-    color: var(--bs-secondary);
+    color: var(--bs-test11);
+    text-decoration: none;
+    transition: text-shadow 10s ease-out, color 2s ease, background-color 10s ease;
+
 }
 
 .go-back:hover {
     color: var(--bs-primary);
+    text-shadow: 0 0 25px var(--bs-primary);
+    text-shadow: 0 0 10px var(--bs-light);
+}
+
+
+/* Footer */
+
+#footer {
+    padding-top: 10px;
+    padding-left: 10px;
+    font-family: "Montserrat";
+    font-weight: 100;
+    font-size: 2dvh;
+
+}
+
+.footer-row {
+    margin: 20px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /*flex-wrap: nowrap;*/
+    justify-content: space-between;
+    gap: 3dvw;
+
+}
+
+.footerLinks {
+    color: var(--bs-test11);
+    text-decoration: none;
+}
+
+.footerLinks:hover {
+    color: var(--bs-light);
+    text-shadow: 0 0 20px var(--bs-primary);
+}
+
+.footerDNC {
+    color: var(--bs-secondary);
+    text-decoration: none;
+}
+
+.footerDNC:hover {
+    color: var(--bs-light);
+    text-decoration: none;
+    text-shadow: 0 0 20px var(--bs-primary);
+}
+
+.copyright {
+    color: var(--bs-test11);
+    display: flex;
+    justify-content: center;
+    padding-top: 5dvh;
 }

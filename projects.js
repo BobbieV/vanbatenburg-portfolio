@@ -1,11 +1,11 @@
 const projectData = {
         "motion-project-1" : {
-        title: "Motion Project 1",
+        title: "No Vacancy",
         details: "Details about the project",
         heroImage: "images/motion icon w bg.png",
     },
         "motion-project-2" : {
-        title: "Motion Project 2",
+        title: "Heartbeat of Alaska",
         details: "Details about the project",
         heroImage: "images/motion icon w bg.png",
     },
